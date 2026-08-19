@@ -35,3 +35,9 @@ I use Git tags as optimization checkpoints. `v1` captures the first working vers
 git tag --list
 git show v1
 ```
+
+## Results by tags
+
+| Tag | Real | User | System |
+| --- | ---: | ---: | ---: |
+| `v1` | 128.58 s | 122.43 s | 5.37 s |
