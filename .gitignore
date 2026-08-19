@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Generated measurement datasets
+measurements*.txt
+
+# Compiled binaries and debug symbols
+odin_1brc
+odin_1brc_profile
+create_measurements_optimized
+*.dSYM/
+
+# Profiling output
+profile-output.txt
+profile.json.gz
+*.trace
+
+# Editor/runtime logs
+nvim.log
